@@ -1,0 +1,16 @@
+{
+  "name": "Campus Voice",
+  "short_name": "CampusVoice",
+  "description": "College Event Review System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

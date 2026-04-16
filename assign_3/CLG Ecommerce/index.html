@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLG </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <div class="nav-left">
+                    <button class="navbar-brand" id="brand-btn">CLG</button>
+                </div>
+                <div class="nav-center">
+                    <select id="theme-select" class="theme-select">
+                        <option value="default">Default</option>
+                        <option value="green">Green</option>
+                        <option value="dark">Dark</option>
+                    </select>
+                </div>
+                <div class="nav-right">
+                    <button class="hamburger" tabindex="0" aria-label="Toggle navigation menu">☰</button>
+                    <ul class="nav-links">
+                        <li><a href="#" id="home-link">Home</a></li>
+                        <li><a href="#" id="products-link">Products</a></li>
+                        <li><a href="cart.html" id="cart-link">Cart (<span id="cart-count">0</span>)</a></li>
+                        <li><a href="login.html" id="login-link">Login</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mt-4">
+        <section id="hero">
+            <h1>Welcome to CLG </h1>
+            <p>Discover amazing products at great prices</p>
+        </section>
+
+        <section id="categories">
+            <h2>Categories</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="electronics">Electronics</div>
+                <div class="category-card" data-category="clothing">Clothing</div>
+                <div class="category-card" data-category="books">Books</div>
+                <div class="category-card" data-category="home">Home & Garden</div>
+            </div>
+        </section>
+
+        <section id="products">
+            <h2>Featured Products</h2>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Search products...">
+                <button id="search-btn">Search</button>
+            </div>
+            <div id="product-grid" class="row"></div>
+        </section>
+
+        <section id="cart-section" class="hidden">
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <div id="cart-total">Total: $0.00</div>
+            <button id="checkout-btn">Proceed to Checkout</button>
+        </section>
+
+        <section id="checkout-section" class="hidden">
+            <h2>Checkout</h2>
+            <form id="checkout-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                     <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Address:</label>
+                    <textarea id="address" required></textarea>
+                </div>
+                <button type="submit">Place Order</button>
+            </form>
+        </section>
+
+        <section id="login-section" class="hidden">
+            <h2>Login</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit">Login</button>
+                <button type="button" id="signup-btn">Sign Up</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 CLG Ecommerce. All rights reserved.</p>
+    </footer>
+
+    <div class="modal" id="product-modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="productModalLabel">Product Details</h5>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body" id="product-details"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

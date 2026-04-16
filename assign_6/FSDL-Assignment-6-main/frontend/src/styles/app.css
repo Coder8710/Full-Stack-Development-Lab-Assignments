@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    @apply bg-gradient-to-br from-slate-50 via-blue-50/30 to-slate-50 text-slate-800 m-0;
+  }
+}

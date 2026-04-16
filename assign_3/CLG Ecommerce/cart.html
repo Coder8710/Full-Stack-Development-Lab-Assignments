@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - CLG Ecommerce</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <div class="nav-left">
+                    <a href="index.html" class="navbar-brand">CLG</a>
+                </div>
+                <div class="nav-center">
+                    <select id="theme-select" class="theme-select">
+                        <option value="default">Default</option>
+                        <option value="green">Green</option>
+                        <option value="dark">Dark</option>
+                    </select>
+                </div>
+                <div class="nav-right">
+                    <button class="hamburger" tabindex="0" aria-label="Toggle navigation menu">☰</button>
+                    <ul class="nav-links">
+                        <li><a href="index.html" id="home-link">Home</a></li>
+                        <li><a href="index.html" id="products-link">Products</a></li>
+                        <li><a href="cart.html" id="cart-link">Cart (<span id="cart-count">0</span>)</a></li>
+                        <li><a href="login.html" id="login-link">Login</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mt-4">
+        <section id="cart-section">
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <div id="cart-total">Total: $0.00</div>
+            <button id="checkout-btn">Proceed to Checkout</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
